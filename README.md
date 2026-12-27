@@ -2,7 +2,12 @@
 
 Pick the ingredients you have, and Cooksy suggests recipes you can cook with them.
 
-🎨 **[View the Figma wireframes and prototype](https://www.figma.com/design/R5ImcmQgcWMmLrkUirpOIB/Cooksy---HCI-Wireframes-and-Prototype?node-id=1-3)**
+🎨 **[Open the Figma file with the clickable prototype](https://www.figma.com/design/R5ImcmQgcWMmLrkUirpOIB/Cooksy---HCI-Wireframes-and-Prototype?node-id=1-3)**
+
+▶️ Open the **Hi-Fi Prototype** page and press **Play** to click through the app.
+
+## Wireframes
+![Cooksy wireframes, all screens](wireframes/cooksy-wireframes.svg)
 
 ## Features in the prototype
 - Welcome, login and sign-up screens (with login error state)
