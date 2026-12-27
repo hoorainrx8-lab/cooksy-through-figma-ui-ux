@@ -7,10 +7,22 @@ Pick the ingredients you have, and Cooksy suggests recipes you can cook with the
 ▶️ Open the **Hi-Fi Prototype** page and press **Play** to click through the app.
 
 ## Hi-Fi Design
-<p align="center"><img src="screens/hifi-welcome.png" alt="Cooksy welcome screen" width="320"></p>
-
-![Hi-fi screens: onboarding, ingredients and recipe matches](screens/hifi-screens-1.png)
-![Hi-fi screens: recipes, cooking mode, favorites and profile](screens/hifi-screens-2.png)
+<table>
+<tr>
+<td align="center" valign="top"><img src="screens/welcome.png" alt="Welcome" width="180"><br><b>Welcome</b></td>
+<td align="center" valign="top"><img src="screens/login.png" alt="Login" width="180"><br><b>Login</b></td>
+<td align="center" valign="top"><img src="screens/home.png" alt="Home" width="180"><br><b>Home</b></td>
+<td align="center" valign="top"><img src="screens/ingredients.png" alt="Ingredients" width="180"><br><b>Ingredients</b></td>
+<td align="center" valign="top"><img src="screens/matches.png" alt="Recipe Matches" width="180"><br><b>Recipe Matches</b></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="screens/recipe.png" alt="Recipe Details" width="180"><br><b>Recipe Details</b></td>
+<td align="center" valign="top"><img src="screens/cooking.png" alt="Cooking Mode" width="180"><br><b>Cooking Mode</b></td>
+<td align="center" valign="top"><img src="screens/complete.png" alt="Completed" width="180"><br><b>Completed</b></td>
+<td align="center" valign="top"><img src="screens/favorites.png" alt="Favorites" width="180"><br><b>Favorites</b></td>
+<td align="center" valign="top"><img src="screens/profile.png" alt="Profile" width="180"><br><b>Profile</b></td>
+</tr>
+</table>
 
 ## Wireframes
 ![Cooksy wireframes, all screens](wireframes/cooksy-wireframes.svg)
