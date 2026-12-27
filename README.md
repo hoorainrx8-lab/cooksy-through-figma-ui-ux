@@ -6,6 +6,12 @@ Pick the ingredients you have, and Cooksy suggests recipes you can cook with the
 
 ▶️ Open the **Hi-Fi Prototype** page and press **Play** to click through the app.
 
+## Hi-Fi Design
+<p align="center"><img src="screens/hifi-welcome.png" alt="Cooksy welcome screen" width="320"></p>
+
+![Hi-fi screens: onboarding, ingredients and recipe matches](screens/hifi-screens-1.png)
+![Hi-fi screens: recipes, cooking mode, favorites and profile](screens/hifi-screens-2.png)
+
 ## Wireframes
 ![Cooksy wireframes, all screens](wireframes/cooksy-wireframes.svg)
 
